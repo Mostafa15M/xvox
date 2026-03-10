@@ -21,8 +21,8 @@ logging.basicConfig(level=logging.INFO)
 print("🚀 CRASH PRO BOT v2.2 | Render Edition")
 
 # Environment variables
-TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
-TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
+TELEGRAM_TOKEN = os.getenv("7044109545:AAF_2u9_HqVGZzFIubnIWCQ3dFm7MyQfmWw")
+TELEGRAM_CHAT_ID = os.getenv("5773032750")
 CRASH_URL = "https://1xbet.com/en/allgamesentrance/crash"
 
 # Directories
